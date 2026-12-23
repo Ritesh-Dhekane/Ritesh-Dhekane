@@ -16,7 +16,7 @@ build it.
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| **2AM Notes Pro** | A private exam-notes portal for MCA and BCA students: notes, past papers and solutions from Google Drive, with read-aloud. | [Live](https://ritesh-dhekane.github.io/2am-notes-pro/) |
+| **2AM Notes Pro** | A private exam-notes portal for MCA, BCA and MBA students: notes, past papers and solutions from Google Drive, with read-aloud. | [Live](https://ritesh-dhekane.github.io/2am-notes-pro/) |
 | **Swakardo** | A digital business card: scan the QR on a printed card to call, WhatsApp or save the contact. | [Live](https://swakardo.pages.dev/) |
 | **Streakline** | A beautiful page of anyone's public GitHub activity: heatmap, streaks, languages and top repos. | [Live](https://ritesh-dhekane.github.io/streakline/) |
 | **Resume Builder** | Pick a template, fill a form, watch a live A4 preview, export a PDF. | [Live](https://ritesh-dhekane.github.io/resume-builder/) |
