@@ -21,8 +21,8 @@ build it.
 | **Streakline** | A beautiful page of anyone's public GitHub activity: heatmap, streaks, languages and top repos. | [Live](https://ritesh-dhekane.github.io/streakline/) |
 | **Resume Builder** | Pick a template, fill a form, watch a live A4 preview, export a PDF. | [Live](https://ritesh-dhekane.github.io/resume-builder/) |
 | **2AM Notes** | A public, Markdown-first exam notes site with search and an audio reader. | [Live](https://ritesh-dhekane.github.io/2am-notes/) |
-| **md2jira** | Write a plan in Markdown, create every Jira epic and ticket in one go. | [Docs](https://ritesh-dhekane.github.io/md2jira/) · [Code](https://github.com/Ritesh-Dhekane/md2jira) |
-| **pr2md** | Read Bitbucket pull requests as Markdown: approvals, builds, tasks and comments, read-only. | [Code](https://github.com/Ritesh-Dhekane/pr2md) |
+| **md2jira** | Write a plan in Markdown, create every Jira epic and ticket in one go. | [Live](https://ritesh-dhekane.github.io/md2jira/) · [Code](https://github.com/Ritesh-Dhekane/md2jira) |
+| **pr2md** | Read Bitbucket pull requests as Markdown: approvals, builds, tasks and comments, read-only. | [Live](https://ritesh-dhekane.github.io/pr2md/) · [Code](https://github.com/Ritesh-Dhekane/pr2md) |
 | **Campusly** | A college ERP: teacher-written notes against the syllabus, attendance, placements, fees, library and hostel. | In development |
 | **Clickpool** | One shared photo gallery for an event: guests scan a QR and upload into the host's own Google Drive. | [Live](https://ritesh-dhekane.github.io/clickpool/) |
 | **TestFlare** | Internal Android build distribution: upload a build, testers install it from a store-style page with a QR. | [Code](https://github.com/Ritesh-Dhekane/testflare) |
